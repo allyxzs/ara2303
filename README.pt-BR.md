@@ -14,7 +14,9 @@ Desenhe duas margens, marque travessias possíveis e compare o acesso a pé.
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2303/actions).
 
